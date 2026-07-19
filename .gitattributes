@@ -1,0 +1,16 @@
+# Normalize line endings for all text files; Git stores LF, checks out
+# the platform-native ending.
+* text=auto eol=lf
+
+*.asm text eol=lf
+*.md   text eol=lf
+*.py   text eol=lf
+*.yml  text eol=lf
+*.yaml text eol=lf
+
+# Binary files - never diff, never touch line endings
+*.docx binary
+*.png  binary
+*.jpg  binary
+*.jpeg binary
+*.gif  binary

@@ -1,0 +1,18 @@
+# OS
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Editors / IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# MARS / MIPS simulator artifacts
+*.class
+*.log
+
+# Local scratch output
+*.tmp
+/scratch/
