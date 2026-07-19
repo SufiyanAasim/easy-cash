@@ -332,7 +332,7 @@ If you have questions, need assistance with assembly linking, or want to report 
 
 ## 📄 License
 
-[MIT License](LICENSE) © 2026 Muhammad Sufiyan Aasim.
+[MIT License](LICENSE) © 2026 Muhammad Sufiyan Aasim (@SufiyanAasim).
 
 ---
 
